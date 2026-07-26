@@ -1,0 +1,11 @@
+{
+  "_readme": "CANONICAL hash of the cross-repo RAG deterministic escalation policy (D-8). Lives in the workspace meta-repo ON PURPOSE: a pin stored next to the file it hashes is self-referential and can be re-pinned locally, which is how the first attempt was defeated. Both consuming repos fetch THIS file at test time and compare their local copies against it. Regenerate with scripts/rag-escalation-policy-lock.sh; it refuses to run if the two consumer copies differ.",
+  "policy_version": "rag-escalation-v3-2026-07-26",
+  "policy_sha256": "ab6c11a12ba9c3c94a25563c07aa5379d4e491546533d98cecf7cb675433f132",
+  "fixtures_sha256": "14fcc7cbcc74aeb1dcc4dd58860465566fb671ae97d73b5ddbab9217da9a9e5b",
+  "updated": "2026-07-26",
+  "consumers": [
+    "mcp-server: src/lib/rag-escalation-policy.ts + src/lib/rag-escalation-fixtures.json",
+    "command-center: server/core/rag/rag-escalation-policy.ts + server/core/rag/rag-escalation-fixtures.json"
+  ]
+}
